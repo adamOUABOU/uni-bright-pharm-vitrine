@@ -17,11 +17,17 @@ Site vitrine réalisé dans le cadre de mon stage chez Uni Bright Pharm. Il pré
 
 ## Technologies
 
-HTML5, CSS3 et JavaScript. Les photos proviennent d’Unsplash et sont incluses au format WebP.
+HTML5, CSS3 et JavaScript pour le site vitrine. React pour la variante du catalogue. Les photos proviennent d’Unsplash et sont incluses au format WebP.
 
 ## Lancer le site
 
 Téléchargez ou clonez le dépôt, puis ouvrez `index.html` dans un navigateur. Les fichiers CSS, JavaScript et le dossier `images/` doivent se trouver au même niveau que `index.html`. Aucune installation n’est nécessaire.
+
+## Catalogue React
+
+Le fichier `catalogue.jsx` contient le composant réutilisable
+`ProductCard`. Il affiche les huit fiches produits à partir des données
+de `products.json`, qui contient les noms, images, prix et notes.
 
 ## Structure du projet
 
@@ -31,5 +37,7 @@ Téléchargez ou clonez le dépôt, puis ouvrez `index.html` dans un navigateur.
 | `style.css` | Mise en page, styles et adaptation mobile |
 | `script.js` | Navigation, onglets et animations |
 | `images/` | Photos du site |
+| `catalogue.jsx` | Composant React et affichage des fiches produits |
+| `products.json` | Données des huit produits |
 
 **Auteur** — Adam Ouabou
