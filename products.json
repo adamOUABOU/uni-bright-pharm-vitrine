@@ -1,0 +1,58 @@
+[
+  {
+    "image": "photo-01.webp",
+    "name": "Totam Rem Aperiam",
+    "oldPrice": "$300",
+    "price": "$200",
+    "rating": "90%"
+  },
+  {
+    "image": "photo-08.webp",
+    "name": "Aute Irure Dolor",
+    "oldPrice": "$300",
+    "price": "$200",
+    "rating": "80%"
+  },
+  {
+    "image": "photo-02.webp",
+    "name": "Consectetur Adipiscing Elit",
+    "oldPrice": "$300",
+    "price": "$200",
+    "rating": "90%"
+  },
+  {
+    "image": "photo-09.webp",
+    "name": "Omnis Voluptas Assumenda",
+    "oldPrice": "$300",
+    "price": "$200",
+    "rating": "70%"
+  },
+  {
+    "image": "photo-05.webp",
+    "name": "Sed Ut Perspiciatis",
+    "oldPrice": "$300",
+    "price": "$200",
+    "rating": "80%"
+  },
+  {
+    "image": "photo-04.webp",
+    "name": "Nemo Enim Ipsam",
+    "oldPrice": "$300",
+    "price": "$200",
+    "rating": "100%"
+  },
+  {
+    "image": "photo-03.webp",
+    "name": "Quis Autem Vel",
+    "oldPrice": "$300",
+    "price": "$200",
+    "rating": "70%"
+  },
+  {
+    "image": "photo-07.webp",
+    "name": "Ratione Voluptatem",
+    "oldPrice": "$300",
+    "price": "$200",
+    "rating": "90%"
+  }
+]
